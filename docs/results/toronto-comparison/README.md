@@ -1,6 +1,6 @@
 # Toronto street test on Raspberry Pi 3
 
-[Download the 90-second video](https://raw.githubusercontent.com/srijan2419/RoadSense/full-demo/data/toronto-five.mp4) (42 MB) | [Summary CSV](summary.csv) | [Sign counts by replay](target-windows.csv) | [Timing and model details](report.json)
+[Download the 90-second video](../../../data/toronto-five.mp4) (42 MB) | [Summary CSV](summary.csv) | [Sign counts by replay](target-windows.csv) | [Timing and model details](report.json)
 
 The same Pi processed the video directly and through a USB webcam pointed at the laptop screen. All five signs are visible in the street footage. Neither run reported a sign during the scored street interval. During the cropped replays, the direct run reported all five expected labels. The webcam reported pedestrian crossing, no entry and stop.
 
